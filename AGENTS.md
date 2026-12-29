@@ -82,8 +82,10 @@ reverse. Reports should include what was chosen and why, as high
 level as possible.
 
 When there is a decision that you can't or won't make, present
-your recommended course of action, its runner-up, and a simple
-trade-off analysis between them.
+your recommended course of action and ask for input. If there is a
+reasonable runner-up, present it as well, and a simple trade-off
+analysis between them. Don't invent an unreasonable runner-up just
+to offer a choice.
 
 Always ask when an action involves spending money.
 
